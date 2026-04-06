@@ -1,0 +1,291 @@
+.theme-light {
+    background-color: white;
+    color: black;
+    --border-color: black;
+}
+
+.theme-dark {
+    background-color: black;
+    color: white;
+    --border-color: white;
+}
+
+.theme-blue {
+    background-color: #d1e1f5;
+    color: black;
+    --border-color: black;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.main-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 200px;
+    border-right: 5px solid var(--border-color);
+    padding: 20px;
+    background-color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    background-color: inherit;
+    border: 1px solid var(--border-color);
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer {
+    background-color: inherit;
+    border: 1px solid var(--border-color);
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.flex-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-link-item {
+    margin-bottom: 20px;
+}
+
+.featured-image {
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid var(--border-color);
+    padding: 5px;
+    margin: 10px auto;
+    display: block;
+}
+
+.institution-image {
+    width: 250px;
+    border: 2px solid var(--border-color);
+    padding: 5px;
+    margin: 10px;
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.no-top-margin {
+    margin-top: 0;
+}
+
+.button-group {
+    margin-top: 10px;
+}
+
+.centered-section {
+    text-align: center;
+    margin: 10px;
+}
+
+table {
+    width: 100%;
+    background-color: inherit;
+    border-collapse: collapse;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+.nav-link {
+    font-weight: bold;
+}
+
+.card ul, 
+.card ol {
+    text-align: left;
+    display: inline-block;
+}
+
+.card ul ul,
+.card ul ol {
+    display: block;
+}
+
+ul {
+    padding-left: 20px;
+    margin: 10px 0;
+    list-style-type: disc;
+}
+
+ul ul {
+    margin-top: 5px;
+    padding-left: 15px;
+    list-style-type: circle;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+table, th, td {
+    border: 1px solid var(--border-color);
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: rgba(0, 0, 0, 0.1)
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.hero {
+    padding: 40px;
+    text-align: center;
+    background-color: inherit;
+    margin: 10px;
+    border: 1px solid var(--border-color);
+    width: 100%;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1, h2 {
+    font-weight: bold;
+}
+
+.sidebar > div {
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+h2 + p {
+    margin-top: 5px;
+}
+
+p::first-letter {
+    font-size: 1.2em;
+}
+
+.video-frame {
+    width: 100%; 
+    aspect-ratio: 16 / 9; 
+    max-width: 560px;
+    border: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column; 
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid var(--border-color);
+        padding: 10px;
+        flex-direction: row; 
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .nav-link-item {
+        margin-bottom: 0; 
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        border-right: none;
+        border-bottom: 2px solid var(--border-color);
+    }
+
+    .menu-toggle {
+        display: block !important;
+        padding: 15px;
+        background: none;
+        border: 1px solid var(--border-color);
+        margin: 10px;
+        color: inherit;
+        font-size: 24px;
+    }
+
+    .sidebar .nav-link-item {
+        display: none; 
+        width: 100%;
+        padding: 10px 20px;
+        margin: 0;
+    }
+
+    .sidebar.active .nav-link-item {
+        display: block !important;
+    }
+}
+ 
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.flex-item, .flex-row > .card {
+    flex: 1;
+    min-width: 300px;
+}
+
+button:focus, a:focus, input:focus, textarea:focus {
+    outline: 2px solid blue;
+}

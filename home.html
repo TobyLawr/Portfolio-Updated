@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toby Lawrence - Home</title>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-light">
+
+    <div class="main-container">
+
+        <nav class="sidebar">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            <div class="nav-link-item">
+                <a href="home.html" class="nav-link">Home</a>
+            </div>
+            <div class="nav-link-item">
+                <a href="experience.html" class="nav-link">Experience</a>
+            </div>
+            <div class="nav-link-item">
+                <a href="projects.html" class="nav-link">Projects</a>
+            </div>
+        </nav>
+
+        <div class="content-area">
+
+            <div class="hero">
+                <h1>Welcome to My Portfolio</h1>
+            </div>
+
+            <div class="card">
+                <h1 class="no-margin">Home</h1>
+                <div class="button-group">
+                    <button id="themeLight">Light</button>
+                    <button id="themeDark">Dark</button>
+                    <button id="themeBlue">Blue</button>
+                </div>
+            </div>
+
+            <div class="centered-section">
+                <div class="card">
+                    <p class="no-top-margin">Listen to some music while you browse this page!</p>
+                    <button id="musicButton">Play Music</button>
+                    <audio id="music">
+                        <source src="backgroundmusic.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Welcome!</h2>
+                <p>
+                    Welcome to my portfolio website! This website highlights a few different projects I have done, 
+                    as well as a little bit about me. Some highlights include my academic background, experiences I have
+                    done and taken part in, as well as highlighting my skills.
+                </p>
+            </div>
+
+            <div class="flex-row">
+                
+                <div class="card">
+                    <h2>About Me</h2>
+                    <p>
+                        I am currently a first year student at Dalhousie University, pursuing a Bachelor of Applied Computer
+                        Science. I have done a lot of work in my academics to do various web design projects, starting with 
+                        learning Python in Grade 11. In grade 12, I did a co-op placement and did some web design and learned
+                        HTML, CSS & JavaScript. And finally, in my first year of university, I learned Java. I have also done 
+                        some work with technical work in my community, and it is something I really enjoy.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Featured Project</h2>
+                    <a href="projects.html">
+                        <img src="featuredproject.png" class="featured-image" alt="Project Image">
+                    </a>
+                    <p>How to dress for the day! This project gives you an outfit based on your mood and the weather.</p>
+                </div>
+
+            </div>
+
+            <div class="card">
+                <h2>Contact Me</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message"></textarea>
+
+                    <button type="submit" aria-label="Send message">Send</button>
+                </form>
+            </div>
+
+            <div class="footer">
+                <p class="no-margin">&copy; <span id="year"></span> Toby Lawrence</p>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+ </body>
+
+</html>

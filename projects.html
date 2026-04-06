@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toby Lawrence - Projects</title>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-light">
+
+    <div class="main-container">
+
+        <nav class="sidebar">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            <div class="nav-link-item">
+                <a href="home.html" class="nav-link">Home</a>
+            </div>
+            <div class="nav-link-item">
+                <a href="experience.html" class="nav-link">Experience</a>
+            </div>
+            <div class="nav-link-item">
+                <a href="projects.html" class="nav-link">Projects</a>
+            </div>
+        </nav>
+
+        <div class="content-area">
+
+            <div class="card">
+                <h1 class="no-margin">Projects</h1>
+                <div class="button-group">
+                    <button id="themeLight">Light</button>
+                    <button id="themeDark">Dark</button>
+                    <button id="themeBlue">Blue</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="no-top-margin">Projects I have made!</h2>
+                <ul>
+                    <li>Web Development from RedSpace co-op
+                        <ul>
+                            <li>How to Dress Application </li>
+                            <li>Tokyo Tourism & Trivia </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex-row">
+                <div class="card">
+                    <h2>How to Dress</h2>
+                    <p>
+                        This site takes your city, mood, and gender to give an outfit for the day. 
+                        It features work with APIs and <a href="https://getbootstrap.com/">Bootstrap</a> UI components.
+                        Check it out <a href="https://tobylawr.github.io/How-to-Dress/">here!</a>
+                    </p>
+                </div>
+                <div class="card center-text">
+                    <h2>How to dress demo</h2>
+                    <video class="featured-image" controls>
+                        <source src="demo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <div class="flex-row">
+                <div class="card">
+                    <h2>Tokyo Tourism & Trivia</h2>
+                    <p>
+                        A small game using alert functions to play trivia, as well as featuring historical and 
+                        cultural highlights of Tokyo.
+                    </p>
+                </div>
+                <div class="card center-text">
+                    <h2>Tokyo Project</h2>
+                    <img src="tokyo.png" class="featured-image" alt="Tokyo project screenshot">
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Photo Gallery</h2>
+                <div class="grid-layout">
+                    <img src="tokyo.png" class="featured-image" alt="Tokyo project screenshot">
+                    <img src="featuredproject.png" class="featured-image" alt="Featured project preview">
+                    <img src="dal.jpeg" class="featured-image" alt="Dalhousie University">
+                    <img src="jlilsley.jpeg" class="featured-image" alt="JL Ilsley High School">
+                </div>
+            </div>
+
+            <div class="footer">
+                <p class="no-margin">&copy; <span id="year"></span> Toby Lawrence</p>
+            </div>
+
+        </div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
